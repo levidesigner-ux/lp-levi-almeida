@@ -1,0 +1,23 @@
+# Credenciais e configurações locais (nunca enviar)
+.staycloud/
+.claude/
+.env
+*.env
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Backups e versões antigas
+_arquivo/
+
+# Recursos pesados e referências de terceiros
+RECURSOS/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Guia interno de publicação (tem dados do domínio)
+COMO PUBLICAR.md

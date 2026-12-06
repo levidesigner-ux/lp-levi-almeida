@@ -1,0 +1,243 @@
+/* Levi Almeida — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --branco: #ffffff; /* Paleta. Texto sobre os azuis escuros, botão primário no tema Noite, janelas claras. */
+  --branco-azulado: #f3f8fd; /* Paleta. Fundo do tema Claro (briefing e peças claras). */
+  --gelo: #ddf4fc; /* Paleta (antes Azul névoa). Núcleo da luz forte atrás da cabeça e do foco dos Pacotes. */
+  --reflexo: #a7dbf1; /* Paleta (Azul reflexo). Bordas luminosas no tema Claro. */
+  --ciano: #5ccbff; /* Paleta. Acento de texto no tema Noite (11:1 sobre breu), numeração #01, ícones check, trecho mais claro da borda que gira. */
+  --assinatura: #069bda; /* Paleta (Azul assinatura). Só ilumina: fios, marcadores, anel de foco no Claro. Nunca texto sobre fundo claro (2,9:1). */
+  --eletrico: #1f6bff; /* Paleta. Círculo do botão, coração da luz da capa e dos Pacotes. Branco sobre ele: 4,6:1 (ícone ou texto a partir de 18px). */
+  --acao: #00669a; /* Paleta (Azul ação). Accent e links no tema Claro. Branco sobre ele: 6,2:1. */
+  --marinho: #0e2b66; /* Paleta. Meio-tom da luz da capa e dos ícones de app; a ponte entre o elétrico e o abismo. */
+  --abismo: #0a1a3a; /* Paleta. Base dos cartões escuros, do dock e da capa (gradiente abismo para breu). */
+  --noite: #071c36; /* Paleta (Azul noite). Texto das janelas claras e do botão branco; fundo de ícones de app. */
+  --breu: #03060f; /* Paleta. Fundo do tema Noite: o papel de parede escuro da página inteira. */
+  --bg: var(--breu); /* Fundo da página. No tema Noite recebe o papel de parede (luz azul, estrias e grão). */
+  --bg-2: var(--abismo); /* Faixa alternada e fundo de miniaturas, um degrau acima de `bg`. */
+  --surface: #0b1630; /* Superfície opaca: formulário do briefing, cartões sem vidro. */
+  --janela: var(--branco); /* Janela clara (estilo área de trabalho) para Serviços e Trabalhos. Branca nos dois temas. */
+  --janela-ink: var(--noite); /* Texto dentro de `janela`. 16:1. */
+  --ink: var(--branco); /* Títulos e texto principal sobre `bg`, `bg-2` e `surface`. */
+  --soft: #a9bcd6; /* Texto de apoio (lead, descrição). */
+  --muted: #8397b5; /* Notas, legendas, rodapé. Não usar abaixo de 13px. */
+  --accent: var(--ciano); /* Segunda linha do título, eyebrow, numeração e links. */
+  --line: rgba(170,200,240,.14); /* Divisórias e trilhos. Decorativo. */
+  --line-2: rgba(170,200,240,.28); /* Borda do botão de vidro e de campos. */
+  --glass: rgba(255,255,255,.07); /* Vidro dos cartões (Pacotes, contato). No Noite vai em gradiente de .10 para .03, de cima para baixo. */
+  --glass-2: rgba(10,26,58,.45); /* Vidro mais denso: dock e barra fixa. */
+  --glass-line: rgba(170,200,240,.22); /* Fio de luz fixo de 1px em painel de vidro. */
+  --spot: rgba(255,255,255,.10); /* Tinta do vidro que aparece onde o mouse está (`.spot`). Dentro de `janela`, use a do Claro. */
+  --btn-bg: var(--branco); /* Fundo do botão primário (cápsula). */
+  --btn-ink: var(--noite); /* Rótulo do botão primário. */
+  --bola: var(--eletrico); /* Círculo com a seta dentro do botão primário. Gira -45° no hover. */
+  --hero-nome: var(--branco); /* Nome gigante atrás da foto. No Noite vai em gradiente branco, gelo e ciano apagado. Decorativo (aria-hidden). */
+  --luz: rgba(220,244,255,.95); /* Núcleo da luz forte: atrás da cabeça na capa e no centro do foco dos Pacotes. */
+  --glow: rgba(31,107,255,.45); /* Luz azul difusa em volta do núcleo e sob janelas. */
+  --stripe: rgba(220,244,255,.10); /* Estrias verticais de luz refratada, sempre mascaradas para sumir antes do texto. */
+  --giro: var(--ciano); /* Trecho aceso da borda que gira nos Pacotes (segue para branco e elétrico no mesmo gradiente). */
+  --bad: #ff8a7a; /* Erro de formulário, sempre com texto. */
+  --shadow-capa: 0 0 0 1px rgba(170,200,240,.14), 0 40px 120px -40px rgba(31,107,255,.55);
+  --shadow-janela: 0 40px 100px -40px rgba(31,107,255,.45), 0 0 0 1px rgba(170,200,240,.2);
+  --shadow-vidro: inset 0 1px 0 rgba(255,255,255,.18), 0 30px 60px -30px rgba(3,6,15,.8);
+  --shadow-destaque: inset 0 1px 0 rgba(255,255,255,.35), 0 0 60px -10px rgba(92,203,255,.45), 0 30px 60px -30px rgba(3,6,15,.8);
+}
+[data-theme="light"] {
+  --branco: #ffffff;
+  --branco-azulado: #f3f8fd;
+  --gelo: #ddf4fc;
+  --reflexo: #a7dbf1;
+  --ciano: #5ccbff;
+  --assinatura: #069bda;
+  --eletrico: #1f6bff;
+  --acao: #00669a;
+  --marinho: #0e2b66;
+  --abismo: #0a1a3a;
+  --noite: #071c36;
+  --breu: #03060f;
+  --bg: var(--branco-azulado);
+  --bg-2: #e9f3fb;
+  --surface: var(--branco);
+  --janela: var(--branco);
+  --janela-ink: var(--noite);
+  --ink: var(--noite);
+  --soft: #3e5470;
+  --muted: #5b6f87;
+  --accent: var(--acao);
+  --line: rgba(0,102,154,.16);
+  --line-2: rgba(0,102,154,.28);
+  --glass: rgba(255,255,255,.62);
+  --glass-2: rgba(255,255,255,.82);
+  --glass-line: rgba(167,219,241,.9);
+  --spot: rgba(31,107,255,.10);
+  --btn-bg: var(--noite);
+  --btn-ink: var(--branco);
+  --bola: var(--eletrico);
+  --hero-nome: var(--acao);
+  --luz: rgba(220,244,255,.95);
+  --glow: rgba(6,155,218,.22);
+  --stripe: rgba(6,155,218,.10);
+  --giro: var(--assinatura);
+  --bad: #b4382c;
+  --shadow-vidro: 0 24px 60px -24px rgba(6,90,150,.35);
+}
+:root {
+  --space-10: 10px; /* Ícone e texto em botões e itens. */
+  --space-14: 14px; /* Entre apps e cartões pequenos. */
+  --space-16: 16px; /* Entre cartões de pacote; dentro de cartões. */
+  --space-22: 22px; /* Padding do pacote (24 × 22) e entre capas de trabalho. */
+  --space-40: 40px; /* Margem lateral máxima. No site: clamp(16px, 3vw, 40px). */
+  --space-100: 100px; /* Distância entre janelas e seções. No site: clamp(48px, 7vw, 100px). */
+  --container-max: 1180px; /* Largura das janelas e dos Pacotes (a capa vai até 1320px). */
+  --r-sm: 10px; /* Capa de projeto dentro da janela. */
+  --r-app: 15px; /* Ícone de app (o item do dock usa 14px). */
+  --r-md: 16px; /* Apps, projetos, itens #01 a #04. */
+  --r-janela: 18px; /* Janelas claras. */
+  --r-lg: 22px; /* Cartões de pacote e dock. */
+  --r-xl: 24px; /* Bloco de contato. */
+  --r-capa: 36px; /* Cartão da capa (28px abaixo de 900px). */
+  --r-pill: 999px; /* Botões, selo, chips. */
+  --blur-vidro: 22px; /* backdrop-filter dos cartões de vidro (saturate 150%). */
+  --blur-barra: 20px; /* Dock e barra fixa (saturate 160%). */
+  --blur-mouse: 14px; /* Vidro que segue o mouse (saturate 170%, brightness 1.15). */
+  --bp-celular: 520px; /* Projetos em uma coluna. */
+  --bp-tablet: 900px; /* Capa empilha e o menu some (fica o dock). */
+  --bp-pacotes: 1060px; /* Pacotes em 2 colunas (1 abaixo de 560px). */
+  --font-display: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --font-text: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --text-nome-gigante: 800 470px/0.8 var(--font-display);
+  --text-palavra-fundo: 800 250px/0.85 var(--font-display);
+  --text-titulo-hero: 800 92px/0.95 var(--font-display);
+  --text-titulo-secao: 800 64px/0.98 var(--font-display);
+  --text-titulo-janela: 800 48px/1 var(--font-display);
+  --text-titulo-plano: 800 28px/1 var(--font-display);
+  --text-saudacao: 600 22px/1.2 var(--font-display);
+  --text-nome-menu: 800 22px/1 var(--font-display);
+  --text-titulo-card: 700 16px/1.2 var(--font-display);
+  --text-lead: 400 17px/1.6 var(--font-text);
+  --text-corpo: 400 15px/1.6 var(--font-text);
+  --text-corpo-card: 400 13.5px/1.55 var(--font-text);
+  --text-botao: 600 14.5px/1 var(--font-text);
+  --text-navegacao: 500 14px/1 var(--font-text);
+  --text-nota: 400 13.5px/1.5 var(--font-text);
+  --text-rotulo: 600 12.5px/1.3 var(--font-text);
+  --text-eyebrow: 600 12.5px/1.3 var(--font-text);
+}
+.nome-gigante {
+  font-family: var(--font-display);
+  font-size: 470px;
+  line-height: 0.8;
+  font-weight: 800;
+  letter-spacing: -0.07em;
+}
+.palavra-fundo {
+  font-family: var(--font-display);
+  font-size: 250px;
+  line-height: 0.85;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+.titulo-hero {
+  font-family: var(--font-display);
+  font-size: 92px;
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.titulo-secao {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 0.98;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.titulo-janela {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.titulo-plano {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.saudacao {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.nome-menu {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+.titulo-card {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.lead {
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo-card {
+  font-family: var(--font-text);
+  font-size: 13.5px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.botao {
+  font-family: var(--font-text);
+  font-size: 14.5px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.navegacao {
+  font-family: var(--font-text);
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.nota {
+  font-family: var(--font-text);
+  font-size: 13.5px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.rotulo {
+  font-family: var(--font-text);
+  font-size: 12.5px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.eyebrow {
+  font-family: var(--font-text);
+  font-size: 12.5px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}

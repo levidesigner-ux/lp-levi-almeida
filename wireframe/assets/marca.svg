@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Levi Almeida">
+  <defs>
+    <!-- fundo do quadrado: abismo no centro, breu nas bordas -->
+    <radialGradient id="lm-fundo" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#071C36"/>
+      <stop offset=".6" stop-color="#050C1E"/>
+      <stop offset="1" stop-color="#03060F"/>
+    </radialGradient>
+    <!-- borda luminosa: ciano em cima e embaixo, elétrico nas laterais -->
+    <linearGradient id="lm-borda" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDF4FC"/>
+      <stop offset=".18" stop-color="#5CCBFF"/>
+      <stop offset=".5" stop-color="#1F6BFF"/>
+      <stop offset=".82" stop-color="#5CCBFF"/>
+      <stop offset="1" stop-color="#DDF4FC"/>
+    </linearGradient>
+    <!-- reflexo de vidro na metade de cima -->
+    <linearGradient id="lm-vidro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- L: branco que esfria para gelo embaixo -->
+    <linearGradient id="lm-letra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDF4FC"/>
+    </linearGradient>
+    <pattern id="lm-grade" width="11" height="11" patternUnits="userSpaceOnUse" x="6" y="6">
+      <path d="M11 0H0V11" fill="none" stroke="#5CCBFF" stroke-opacity=".09" stroke-width=".6"/>
+    </pattern>
+    <clipPath id="lm-dentro"><rect x="8" y="8" width="84" height="84" rx="22"/></clipPath>
+    <filter id="lm-brilho" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="lm-brilho-dentro" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  </defs>
+
+  <!-- brilho azul em volta -->
+  <rect x="8" y="8" width="84" height="84" rx="22" fill="none" stroke="#1F6BFF" stroke-width="5" opacity=".75" filter="url(#lm-brilho)"/>
+
+  <!-- quadrado de vidro -->
+  <rect x="8" y="8" width="84" height="84" rx="22" fill="url(#lm-fundo)"/>
+  <g clip-path="url(#lm-dentro)">
+    <rect x="8" y="8" width="84" height="84" fill="url(#lm-grade)"/>
+    <!-- luz interna junto à borda, mais forte embaixo (como na referência) -->
+    <rect x="8" y="8" width="84" height="84" rx="22" fill="none" stroke="#5CCBFF" stroke-width="7" opacity=".7" filter="url(#lm-brilho-dentro)"/>
+    <ellipse cx="50" cy="94" rx="40" ry="10" fill="#1F6BFF" opacity=".55" filter="url(#lm-brilho)"/>
+    <ellipse cx="50" cy="6" rx="34" ry="6" fill="#5CCBFF" opacity=".35" filter="url(#lm-brilho)"/>
+    <rect x="8" y="8" width="84" height="84" rx="22" fill="url(#lm-vidro)"/>
+  </g>
+  <rect x="8.8" y="8.8" width="82.4" height="82.4" rx="21.2" fill="none" stroke="url(#lm-borda)" stroke-width="1.8"/>
+
+  <!-- L: duas peças inclinadas com um vão entre elas -->
+  <g fill="url(#lm-letra)" stroke="url(#lm-letra)" stroke-width="2.4" stroke-linejoin="round" transform="translate(50 50) scale(1.12) translate(-50 -50)">
+    <path d="M38.2 25.6 L56.6 25.6 L42.2 57.4 L23.8 57.4 Z"/>
+    <path d="M46.8 58.6 L76.4 58.6 L67.2 74.6 L50.8 74.6 Z"/>
+  </g>
+</svg>
